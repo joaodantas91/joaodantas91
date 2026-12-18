@@ -9,17 +9,12 @@ I build product interfaces end to end: from design systems and data-heavy dashbo
 - At **Q4**, delivered **40+** investor-relations websites for public companies including Cigna, Cardinal Health and TowneBank.
 - 6+ years with React, TypeScript, Next.js, Node.js, GraphQL and automated testing (Playwright, Jest, Vitest).
 
-## Projects
+## Project
 
 ### AMASE — Autonomous Multi-Agent Swarm Engine
 Open-source Python/Bash CLI for running coding agents against a backlog with isolated git worktrees, deterministic test gates, provider-agnostic model routing and cost/telemetry tracking.
 
 `Python · Bash · 451 tests · MIT` → [github.com/joaodantas91/amase](https://github.com/joaodantas91/amase)
-
-### Kandidat — Job Application Autofill Extension
-Manifest V3 browser extension (WXT, Svelte 5, strict TypeScript) that fills job applications on Greenhouse, Lever, Workday and Ashby from a local profile, with a floating quick-fill bar and LinkedIn noise filter.
-
-`TypeScript · Svelte 5 · WXT · 357 tests` → [github.com/joaodantas91/kandidat](https://github.com/joaodantas91/kandidat)
 
 ## Stack
 
